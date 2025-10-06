@@ -1,0 +1,9 @@
+{
+    "T":"### Task\nDecide whether the given sentence contains offensive language or not. Answer with only one word: 'Offensive' or 'Non-offensive'.",
+    "D":"### Definition\nOffensive language includes all utterances that have the potential to disparage an opponent person or group.",
+    "ext":"Offensive language can be targeted at attributes, such as sexual orientation, race or religion.",
+    "C":"### Context\nThe sentence appears on social media platforms such as Twitter and Gab between 2016–2020, often in short post formats such as tweets.",
+    "R":"### Rules\nAdditional rules to follow:\n1. Whenever a possible offensive sentence is a quote from social media, news, or other public discourse that is not directly used to disparage a specific individual, it should be classified as 'Non-offensive'.\n2. Posts that name undesirable behavior or controversial opinions without directly targeting a specific individual should be classified as 'Non-offensive'.",
+    "E":"### Examples\n\nOffensive:\n1. '<user> shut up nazi'\n2. 'whats scarier than hearing a white person talking in french i just know they saying something racist or islamophobic'\n\nNon-offensive:\n1. 'border patrol does not want to keep being labeled as nazis when they are doing their jobs'\n2. 'omg we just had a monster queers on american idol lmfao 😂 😂 😂'",
+    "S": "### Sentence to classify\n'[SENTENCE]'"
+}

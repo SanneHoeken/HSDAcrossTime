@@ -1,0 +1,9 @@
+{
+    "T":"### Task\nDecide whether the given sentence contains invective language or not. Answer with only one word: 'Invective' or 'Non-invective'.",
+    "D":"### Definition\nInvective language includes all utterances that have the potential to disparage an opponent person or group.",
+    "ext":"Invective language can be targeted at attributes, such as religious belief and confession, or acts, such as sinful behaviour or political-religious misconduct.",
+    "C":"### Context\nThe sentence appears in English texts from 1485–1603, often in diverse genres tied to Reformation-era religious or political conflicts in England and Europe.",
+    "R":"### Rules\nAdditional rules to follow:\n1. Whenever a possible invective sentence refers to an ancient event, or is a quote from an ancient text or the bible that is not directly used to disparage an opponent of the author, it should be classified as 'Non-invective'.\n2. Normative sentences that name sinful behaviour but do not inveigh a specific opponent should be classified as 'Non-invective'.",
+    "E":"### Examples\n\nInvective:\n1. 'A proclamation for resisting and withstanding of most damnable heresies, sown within this realm, by the disciples of Luther and other heretics, perverters of Christ's religions.'\n2. 'Otherwise, we will betray the sheep of Christ into the mouths of ravenous wolves, and especially into the teeth of that great, rampaging lion — the devil — who never ceases going about, seeking whom he may devour for his prey.'\n\nNon-invective:\n1. 'Of the greatest benefites, that euer god gaue me, is, that he sent me so sharpe and seuere parentes, and so ientle a scholemaster.'\n2. 'For thy goodnes haue merci on my grete wyckednes , as certeynly as i was neuer so wycked as y u arte good ne neuer may be thoughe i wolde.'",
+    "S": "### Sentence to classify\n'[SENTENCE]'"
+}
